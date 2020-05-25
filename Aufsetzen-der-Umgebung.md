@@ -82,6 +82,7 @@ requirements (schlussendlich nicht alle benötigt):
 * malmopy	0.1.0	
 * matplotlib	3.2.1	
 * minecraft-py	0.0.2	
+* minerl	0.2.0
 * mistune	0.8.4	0.8.4
 * nbconvert	5.6.1	
 * nbformat	5.0.6	
