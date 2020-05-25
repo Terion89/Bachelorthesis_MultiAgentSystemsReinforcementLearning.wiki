@@ -7,6 +7,8 @@ Umgebungsabhängigkeiten schaffen: [Windows Requirements 1](https://github.com/m
 
 Minecraft installieren: [Minecraft](https://www.minecraft.net/de-de/download/ "Minecraft")
 
+OpenAI GYM installieren: [OpenAI Gym](https://github.com/openai/gym "OpenAI Gym")
+
 Client Verzeichnis: C:\Users\raven\Documents\Malmo_Umgebung\Minecraft launchClient.bat 
 Hier liegen die relevanten py-Dateien C:\Users\raven\Documents\Malmo_Umgebung\thesis 
 
