@@ -1,1 +1,1 @@
-Welcome to the Bachelorthesis_MultiAgentSystemsReinforcementLearning wiki!
+Bachelorthesis: Multi-Agent Systems and Reinforcement Learning
