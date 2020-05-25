@@ -1,4 +1,4 @@
-Umgebungs-Logdatei:
+_**Umgebungs-Logdatei:**_
 
 Download: [Malmo-0.37.0-Windows-64bit_withBoost_Python3.6.zip](https://github.com/microsoft/malmo/releases "Malmo-0.37.0-Windows-64bit_withBoost_Python3.6.zip")    
 
