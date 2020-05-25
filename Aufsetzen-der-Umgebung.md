@@ -77,6 +77,7 @@ requirements (schlussendlich nicht alle benötigt):
 * jupyterlab-server	1.1.1	
 * keras-rl	0.4.2	
 * kiwisolver	1.2.0	
+* libopencv	0.0.1	
 * lxml	4.5.0	
 * malmo	0.36.0.0	
 * malmopy	0.1.0	
