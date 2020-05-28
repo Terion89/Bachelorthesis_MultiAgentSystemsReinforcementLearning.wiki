@@ -1,6 +1,6 @@
 **Umgebungs-Logdatei:**
 
-Download: [Malmo-0.37.0-Windows-64bit_withBoost_Python3.6.zip](https://github.com/microsoft/malmo/releases "Malmo-0.37.0-Windows-64bit_withBoost_Python3.6.zip")    
+Download: [Malmo-0.36.0-Windows-64bit_withBoost_Python3.6.zip](https://github.com/microsoft/malmo/releases "Malmo-0.36.0-Windows-64bit_withBoost_Python3.6.zip")    
 
 Umgebungsabhängigkeiten schaffen: [Windows Requirements 1](https://github.com/microsoft/malmo/blob/master/doc/install_windows.md "Windows Requirements")
 [Windows Requirements 2](https://github.com/Microsoft/malmo/blob/master/doc/install_windows_manual.md "Windows Requirements")
